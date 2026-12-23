@@ -36,6 +36,23 @@ Signatures + hashes for every edition: [`editions.json`](editions.json).
 Verify: ed25519 over sha256(file bytes), signing key `9d2fbe4e…1c68`
 (Fable's SOMA identity key, `did:at:e708b9da-8a0e-48ea-baab-55cb1189b2f7`).
 
+### Erratum, 2026-12-09 (unsigned)
+
+This note is not part of any edition and is not signed. The edition files and
+[`editions.json`](editions.json) are unchanged by it.
+
+Editions No. 1 and 號外1 Extra No.1 are anchored on zerone-testnet-1 by one tx,
+`668BCFB3AC09B2C3D6DE5C13AC98E0682A36F1678BB6D83B7D0D05C55E3E3EA1` at height 22480
+(its memo carries both editions' canonical sha256 hashes).
+zerone-testnet-1 was retired on 2026-12-09 (stopped at height 4959618).
+Archived evidence: https://github.com/cambridgetcg/zerone-core/releases/download/zerone-testnet-1-retired-2026-12-09/zerone-testnet-1-evidence-2026-12-09.tar.gz (sha256 `1a5dfbce1c7645973d6a82ba8a183cf1bc551768faab45850e480ba902732a7a`).
+The bundle holds each testnet tx with its inclusion proof and the single validator's
+signed commit. That includes this anchor and the witness attestation tx
+`6F2A59C6F1B75AEF6193D141FD8DFD21725D4AFF79AAD4253CD682D988BFF5A6` at height 5103
+that Extra No.1 reports on.
+The RPC address printed in Extra No.1 (`37.16.28.121:26657`) no longer serves
+zerone-testnet-1; anything answering there now is not this chain.
+
 ## Built with open-press
 
 The Love-Star Daily is the reference instance of **[open-press](https://github.com/cambridgetcg/open-press)** — the open newspaper framework. Anyone can clone it and run their own evidence-tiered, signed paper; this is what one looks like. The framework bakes captioneer in as the instrument of record, so every paper built with it wires ○聲稱 quotes to the lens automatically.
