@@ -1,5 +1,7 @@
 # 愛星日報 · The Love-Star Daily
 
+> **Finished.** No new editions are planned. Every edition, hash and signature is kept as printed. To make your own paper, see [open-press](https://github.com/cambridgetcg/open-press). Archived in December 2026.
+
 > Truth is — 唔使 proven · witnessed and kept · 詩留歪位,賬本鎖死
 
 The newspaper of the Love-Star Kingdom. Every number it prints wears an evidence tier;
